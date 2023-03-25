@@ -9,8 +9,7 @@ These pieces of information need to be provided as command-line arguments.
 ```sh
 onspringcli.exe -sk 000000ffffff000000ffffff/00000000-ffff-0000-ffff-000000000000 -a 100
 ```
-
-## Obtaining Configuration Values
+**Notes:**
 
 - `Source Api Key` can be obtained as outlined in this repository's README.md [API Key](https://github.com/StevanFreeborn/OnspringCLI#apikey) section.
 - `App Id` can be obtained...
