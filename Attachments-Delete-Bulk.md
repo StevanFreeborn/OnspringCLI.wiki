@@ -7,7 +7,7 @@ When executing the command you will need to provide it with a `Source Api Key` a
 These pieces of information need to be provided as command-line arguments.
 
 ```sh
-onspringcli.exe -sk 000000ffffff000000ffffff/00000000-ffff-0000-ffff-000000000000 -a 100
+onspringcli.exe attachments delete bulk -sk 000000ffffff000000ffffff/00000000-ffff-0000-ffff-000000000000 -a 100
 ```
 
 **Notes:**
