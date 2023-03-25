@@ -42,7 +42,7 @@ The settings file should contain the following key-value pairs. See example [her
 - `Api Keys` can be obtained as outlined in this repository's README.md [API Key](https://github.com/StevanFreeborn/OnspringCLI#apikey) section.
 - `App Ids` can be obtained...
   - by using the [Onspring API's](https://api.onspring.com/swagger/index.html) [/Apps](/Apps) endpoint
-  - by looking at the url of the app in your browser.
+  - by looking at the url of the app in your browser. i.e. `https://instance.onspring.com/Admin/App/134`
 - `Field Ids` can be obtained...
   - by using the [Onspring API's](https://api.onspring.com/swagger/index.html) [/Fields/appId/{appId}](Fields/appId/{appId}) endpoint
   - by using an app's Fields & Objects report
