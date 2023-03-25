@@ -7,7 +7,7 @@ When executing the command you will need to provide it with a `Source Api Key` a
 These pieces of information need to be provided as command-line arguments.
 
 ```sh
-onspringcli.exe -sk 000000ffffff000000ffffff/00000000-ffff-0000-ffff-000000000000 -a 100
+onspringcli.exe attachments report -sk 000000ffffff000000ffffff/00000000-ffff-0000-ffff-000000000000 -a 100
 ```
 **Notes:**
 
@@ -22,19 +22,19 @@ This command currently has a number of options that can be passed as command-lin
 
 - **App Id:** `--app-id` or `-a`
   - Allows you to specify an App Id to report on.
-  - **Example usage:** `onspringcli.exe -a 100`
+  - **Example usage:** `onspringcli.exe attachments report -a 100`
 - **Output Directory:** `--output-directory` or `-o`
   - Allows you to specify the name of the folder the report should be written in.
-  - **Example usage:** `onspringcli.exe -o report_folder`
+  - **Example usage:** `onspringcli.exe attachments report -o report_folder`
 - **Files Filter:** `--files-filter` or `-ff`
   - Allows you to specify what files to include in the report by providing a comma separated list of file ids.
   - Note files with ids not included in the provided list will not be included in the report.
-  - **Example usage:** `onspringcli.exe -ff 1,2,3`
+  - **Example usage:** `onspringcli.exe attachments report -ff 1,2,3`
 - **Files Filter Csv:** `--files-filter-csv` or `-ffcsv`
   - Allows you to specify what files to include in the report by providing a path to a `.csv` file that contains a list of file ids.
   - Note files with ids not included in the provided `.csv` file will not be included in the report.
   - Note your csv file should _**NOT**_ contain a header row.
-  - **Example usage:** `onspringcli.exe -ffcsv files.csv`
+  - **Example usage:** `onspringcli.exe attachments report -ffcsv files.csv`
 
 **Note:** These are in addition to the [Global Options](https://github.com/StevanFreeborn/OnspringCLI#global-options) detailed in this repository's README.md.
 
