@@ -10,7 +10,7 @@ These pieces of information need to be provided as command-line arguments.
 onspringcli.exe -sk 000000ffffff000000ffffff/00000000-ffff-0000-ffff-000000000000 -a 100
 ```
 
-### Obtaining Configuration Values
+## Obtaining Configuration Values
 
 - `Source Api Key` can be obtained as outlined in this repository's README.md [API Key](https://github.com/StevanFreeborn/OnspringCLI#apikey) section.
 - `App Id` can be obtained...
@@ -49,7 +49,7 @@ Example Output Folder Name:
 output
 ```
 
-### Report
+## Report
 
 The command will generate a report that contains information about the attachments that were found in the app. This report will be saved to the output folder as a `.csv` file. The report will contain the following information about each attachment:
 
