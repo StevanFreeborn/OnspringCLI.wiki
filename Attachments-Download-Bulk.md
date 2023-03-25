@@ -7,7 +7,7 @@ When executing the command you will need to provide it with a `Source Api Key` a
 These pieces of information need to be provided as command-line arguments.
 
 ```sh
-onspringcli.exe -sk 000000ffffff000000ffffff/00000000-ffff-0000-ffff-000000000000 -a 100
+onspringcli.exe attachments download bulk -sk 000000ffffff000000ffffff/00000000-ffff-0000-ffff-000000000000 -a 100
 ```
 
 **Notes:**
@@ -23,19 +23,19 @@ This command currently has a number of options that can be passed as command-lin
 
 - **App Id:** `--app-id` or `-a`
   - Allows you to specify an App Id to download attachments from.
-  - **Example usage:** `onspringcli.exe -a 100`
+  - **Example usage:** `onspringcli.exe attachments download bulk -a 100`
 - **Output Directory:** `--output-directory` or `-o`
   - Allows you to specify the name of the folder the attachments will be downloaded in.
-  - **Example usage:** `onspringcli.exe -o downloads_folder`
+  - **Example usage:** `onspringcli.exe attachments download bulk -o downloads_folder`
 - **Fields Filter:** `--fields-filter` or `-ff`
   - Allows you to specify what fields attachments will be downloaded from by providing a comma separated list of field ids.
-  - **Example usage:** `onspringcli.exe -ff 1,2,3`
+  - **Example usage:** `onspringcli.exe attachments download bulk -ff 1,2,3`
 - **Records Filter:** `--records-filter` or `-rf`
   - Allows you to specify what records attachments will be downloaded from by providing a comma separated list of record ids.
-  - **Example usage:** `onspringcli.exe -rf 1,2,3`
+  - **Example usage:** `onspringcli.exe attachments download bulk -rf 1,2,3`
 - **Report Filter:** `--report-filter` or `-rpf`
   - Allows you to specify an id for a report whose records' attachments will be downloaded.
-  - **Example usage:** `onspringcli.exe -rpf 1`
+  - **Example usage:** `onspringcli.exe attachments download bulk -rpf 1`
 
 **Note:**
 
