@@ -13,7 +13,7 @@ onspringcli.exe attachments report -sk 000000ffffff000000ffffff/00000000-ffff-00
 
 - `Source Api Key` can be obtained as outlined in this repository's README.md [API Key](https://github.com/StevanFreeborn/OnspringCLI#apikey) section.
 - `App Id` can be obtained...
-  - by using the [Onspring API's](https://api.onspring.com/swagger/index.html) [/Apps](/Apps) endpoint
+  - by using the [Onspring API's](https://api.onspring.com/swagger/index.html) /Apps endpoint
   - by looking at the url of the app in your browser. i.e. `https://instance.onspring.com/Admin/App/134`
 
 ## Options
